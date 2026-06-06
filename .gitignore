@@ -1,0 +1,35 @@
+# Build outputs
+*.exe
+*.o
+*.obj
+*.dll
+*.pdb
+*.ilk
+
+# Local OpenCV source/build folders or Windows junctions
+build/
+opencv/
+
+# Large provided datasets and archives
+olympus/
+olympus.zip
+
+# Generated feature databases
+baseline_features.csv
+histogram_features.csv
+multihistogram_features.csv
+texturecolor_features.csv
+yolo_olympus_features_cpp.csv
+yolo_sample_features.csv
+
+# Model files generated/downloaded locally
+yolov8n.pt
+yolov8n.onnx
+
+# Office temporary files
+~$*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
